@@ -63,7 +63,7 @@ compinit
 alias ls='eza --icons --oneline'
 
 export PATH="$HOME/.cargo/bin:$PATH"
-export AWS_PROFILE=openmail
+export AWS_PROFILE=default
 export PYENV_ROOT="$HOME/.pyenv"
 command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init -)"
@@ -318,11 +318,11 @@ Download links:
     required = true
 
 [user]
-    name = samguyette-s1
-    email = sam.guyette@system1.com
+    name = your-username
+    email = your.email@example.com
 
 [core]
-    excludesFile = /Users/sam.guyette/.gitignore_global
+    excludesFile = ~/.gitignore_global
 ```
 
 ### ~/.gitignore_global
@@ -390,8 +390,8 @@ fzf             krb5            mysql           python@3.12     zlib
 ```
 * system (default)
   3.12.11
-  3.12.11/envs/pub-activation-3.12.11
-  pub-activation-3.12.11 -> ~/.pyenv/versions/3.12.11/envs/pub-activation-3.12.11
+  3.12.11/envs/my-project-3.12.11
+  my-project-3.12.11 -> ~/.pyenv/versions/3.12.11/envs/my-project-3.12.11
 ```
 
 ### Key Configuration (in .zshrc)
